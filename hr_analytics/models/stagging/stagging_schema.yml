@@ -1,0 +1,36 @@
+
+version: 2
+
+sources:
+  - name: employee
+    schema: hr_analytics
+    tables:
+      - name: hr_analytics
+        description: "Table containing employee data"
+        columns:
+          - name: NIK_KARYAWAN
+            description: "Employee Identification Number"
+          - name: PERUSAHAAN
+            description: "Company Name"
+          - name: HIRE_DATE
+            description: "Date of Hiring"
+          - name: TERMINATION_DATE
+            description: "Date of Termination"
+          - name: STATUS 
+            description: "Employment Status"
+            
+models:
+  - name: cleansing
+    description: "Model for cleansing employee data"
+    config:
+      materialized: view
+    columns:
+      - name: hire_date
+        description: "Date of Hiring"
+      - name: termination_date
+        description: "Date of Termination"
+  - name: dim_date
+    description: "Dimension table for dates"
+    config:
+      materialized: table
+

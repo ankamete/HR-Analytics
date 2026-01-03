@@ -1,0 +1,48 @@
+
+version: 2
+
+sources:
+  - name: date
+    schema: hr_analytics
+    tables:
+      - name: dim_date
+        description: "Dimension table for dates"
+        columns:
+          - name: date_day
+            description: "Day of the date"
+          - name: day_of_week
+            description: "Day of the week"
+          - name: week_number
+            description: "Week number of the year"
+          - name: month_number
+            description: "Month number of the year"
+          - name: year_number
+            description: "Year number"
+          - name: day_name
+            description: "Name of the day"
+          - name: month_name
+            description: "Name of the month"
+          - name: date_granularity
+            description: "Granularity of the date"
+            
+models:
+  - name: metric_calculation
+    description: "Model for calculating HR metrics"
+    config:
+      materialized: table
+    columns:
+      - name: tanggal
+        description: "Date for the metric"
+      - name: num_resign
+        description: "Number of resignations"
+      - name: num_new_hires
+        description: "Number of hirings"
+      - name: net_change
+        description: "Net change in employee count"
+      - name: bouncing_hire
+        description: "Bouncing hire metric"
+      - name: cum_change
+        description: "Cumulative change in employee count"
+      - name: DIM
+        description: "Dimension reference"
+

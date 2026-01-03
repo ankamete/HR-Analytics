@@ -1,0 +1,41 @@
+
+version: 2
+            
+models:
+  - name: headcount_change
+    description: "Model for calculating headcount changes"
+    config:
+      materialized: table
+    columns:
+      - name: tanggal
+        description: "Date for the metric"
+      - name: num_resign
+        description: "Number of resignations"
+      - name: num_new_hires
+        description: "Number of hirings"
+      - name: net_change
+        description: "Net change in employee count"
+      - name: bouncing_hire
+        description: "Bouncing hire metric"
+      - name: cum_change
+        description: "Cumulative change in employee count"
+      - name: prev_cum_change
+        description: "Previous cumulative change in employee count"
+      - name: DIM
+        description: "Dimension reference"
+  - name: retention_rate
+    description: "Model for calculating employee retention rate"
+    config:
+      materialized: table
+    columns:
+      - name: tanggal
+        description: "Date for the metric"
+      - name: prev_cum_change
+        description: "Previous cumulative change in employee count"
+      - name: retaining
+        description: "Number of retained employees"
+      - name: retention_rate
+        description: "Employee retention rate"
+      - name: DIM
+        description: "Dimension reference"
+

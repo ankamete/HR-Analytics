@@ -1,0 +1,110 @@
+[0m11:52:36.506492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078f6100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x121471220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x121471550>]}
+
+
+============================== 11:52:36.510966 | dd257103-dd01-476a-89cf-caa6dbfd293a ==============================
+[0m11:52:36.510966 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:52:36.511503 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error': 'None', 'invocation_command': 'dbt init', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/mac/.dbt', 'log_path': 'logs', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'empty': 'None', 'log_format': 'default', 'printer_width': '80', 'fail_fast': 'False', 'use_colors': 'True', 'target_path': 'None', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'quiet': 'False', 'cache_selected_only': 'False'}
+[0m11:52:36.524542 [info ] [MainThread]: Creating dbt configuration folder at /Users/mac/.dbt
+[0m11:52:47.304074 [debug] [MainThread]: Starter project path: /Volumes/DATA/SidejobProject/recruitment-test/HR Analytics/dbt_venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m11:52:47.317874 [info ] [MainThread]: 
+Your new dbt project "hr_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:52:47.318578 [info ] [MainThread]: Setting up your profile.
+[0m11:54:09.457655 [info ] [MainThread]: Profile hr_analytics written to /Users/mac/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:54:09.504476 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 93.077095, "process_in_blocks": "0", "process_kernel_time": 0.622257, "process_mem_max_rss": "326418432", "process_out_blocks": "0", "process_user_time": 3.489671}
+[0m11:54:09.506105 [debug] [MainThread]: Command `dbt init` succeeded at 11:54:09.505806 after 93.08 seconds
+[0m11:54:09.507627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078f6100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x163611a30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x163611370>]}
+[0m11:54:09.508835 [debug] [MainThread]: Flushing usage events
+[0m11:54:10.690966 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:55:40.782220 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078c3df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1089647f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108964b20>]}
+
+
+============================== 11:55:40.786732 | 10292dee-d902-485a-83c7-072f15d33061 ==============================
+[0m11:55:40.786732 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:55:40.787289 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'version_check': 'True', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'debug': 'False', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'log_path': 'logs', 'log_format': 'default', 'target_path': 'None', 'profiles_dir': '/Users/mac/.dbt', 'warn_error': 'None', 'no_print': 'None', 'indirect_selection': 'eager', 'use_colors': 'True', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'introspect': 'True'}
+[0m11:55:40.801336 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m11:55:40.801748 [info ] [MainThread]: python version: 3.9.6
+[0m11:55:40.802060 [info ] [MainThread]: python path: /Volumes/DATA/SidejobProject/recruitment-test/HR Analytics/dbt_venv/bin/python3
+[0m11:55:40.802364 [info ] [MainThread]: os info: macOS-15.7.3-arm64-arm-64bit
+[0m11:55:43.252539 [info ] [MainThread]: Using profiles dir at /Users/mac/.dbt
+[0m11:55:43.253291 [info ] [MainThread]: Using profiles.yml file at /Users/mac/.dbt/profiles.yml
+[0m11:55:43.253668 [info ] [MainThread]: Using dbt_project.yml file at /Volumes/DATA/SidejobProject/recruitment-test/HR Analytics/dbt_project.yml
+[0m11:55:43.253994 [info ] [MainThread]: adapter type: bigquery
+[0m11:55:43.254286 [info ] [MainThread]: adapter version: 1.10.2
+[0m11:55:43.254575 [info ] [MainThread]: Configuration:
+[0m11:55:43.254854 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:55:43.255134 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:55:43.255410 [info ] [MainThread]: Required dependencies:
+[0m11:55:43.255747 [debug] [MainThread]: Executing "git --help"
+[0m11:55:43.288303 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:55:43.289500 [debug] [MainThread]: STDERR: "b''"
+[0m11:55:43.289901 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:55:43.290285 [info ] [MainThread]: Connection:
+[0m11:55:43.290694 [info ] [MainThread]:   method: oauth
+[0m11:55:43.290992 [info ] [MainThread]:   database: mineral-oarlock-450707-b5
+[0m11:55:43.291269 [info ] [MainThread]:   execution_project: mineral-oarlock-450707-b5
+[0m11:55:43.291548 [info ] [MainThread]:   schema: hr_analytics
+[0m11:55:43.291817 [info ] [MainThread]:   location: US
+[0m11:55:43.292088 [info ] [MainThread]:   priority: interactive
+[0m11:55:43.292357 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m11:55:43.292627 [info ] [MainThread]:   impersonate_service_account: None
+[0m11:55:43.292895 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m11:55:43.293167 [info ] [MainThread]:   job_retries: 1
+[0m11:55:43.293438 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m11:55:43.293708 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m11:55:43.294107 [info ] [MainThread]:   timeout_seconds: 300
+[0m11:55:43.294439 [info ] [MainThread]:   client_id: None
+[0m11:55:43.294727 [info ] [MainThread]:   token_uri: None
+[0m11:55:43.295010 [info ] [MainThread]:   compute_region: None
+[0m11:55:43.295292 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m11:55:43.295578 [info ] [MainThread]:   gcs_bucket: None
+[0m11:55:43.295942 [info ] [MainThread]:   dataproc_batch: None
+[0m11:55:43.296749 [info ] [MainThread]: Registered adapter: bigquery=1.10.2
+[0m11:55:43.594658 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m11:55:43.595223 [debug] [MainThread]: On debug: select 1 as id
+[0m11:55:43.595596 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:55:52.610597 [debug] [MainThread]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: 'Runtime Error
+  Failed to authenticate with supplied credentials
+  error:
+  Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.'
+[0m11:55:52.612386 [debug] [MainThread]: BigQuery adapter: Unhandled error while running:
+select 1 as id
+[0m11:55:52.613110 [debug] [MainThread]: BigQuery adapter: Database Error
+  Runtime Error
+    Failed to authenticate with supplied credentials
+    error:
+    Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+[0m11:55:52.613993 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:55:52.614866 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:55:52.616344 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Volumes/DATA/SidejobProject/recruitment-test/HR Analytics/dbt_project.yml> not found
+
+[0m11:55:52.616788 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >'NoneType' object has no attribute 'close'
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:55:52.625529 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 11.917445, "process_in_blocks": "0", "process_kernel_time": 0.584537, "process_mem_max_rss": "324960256", "process_out_blocks": "0", "process_user_time": 3.205446}
+[0m11:55:52.626505 [debug] [MainThread]: Command `dbt debug` failed at 11:55:52.626334 after 11.92 seconds
+[0m11:55:52.627210 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078c3df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x134278e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x134278910>]}
+[0m11:55:52.627850 [debug] [MainThread]: Flushing usage events
+[0m11:55:54.423436 [debug] [MainThread]: An error was encountered while trying to flush usage events
